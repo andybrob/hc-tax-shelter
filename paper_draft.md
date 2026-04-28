@@ -134,7 +134,9 @@ Each young agent of type $i \in \{W, P\}$ enters period $t$ with two inherited e
 
 In period 1, the young agent chooses savings $s^i_t \geq 0$. We assume for tractability that education of the *current* young agent is predetermined (funded by the parent in the prior period), so the young agent's period-1 budget constraint is simply:
 
-$$s^i_t = w_t h^i_t + b^i_t \tag{1}$$
+$$
+s^i_t = w_t h^i_t + b^i_t \tag{1}
+$$
 
 That is, young agents save their entire income net of the (already paid) parental education expenditure. This timing convention — parents fund education, then children enter the labor market — is standard in dynastic human capital models (see Becker and Tomes, 1986; Galor and Zeira, 1993). In Section 3.5 we discuss how relaxing this assumption would affect the results.
 
@@ -142,17 +144,23 @@ That is, young agents save their entire income net of the (already paid) parenta
 
 In period 2, the old agent earns capital income on accumulated savings. Let $R_t$ denote the gross return to capital in period $t$. The old agent's wealth at the start of period 2 is:
 
-$$\mathcal{W}^i_t \equiv R_t \cdot s^i_{t-1} \tag{2}$$
+$$
+\mathcal{W}^i_t \equiv R_t \cdot s^i_{t-1} \tag{2}
+$$
 
 ### 3.3 Preferences
 
 Old agents derive utility from own consumption $c^i_t$ and from a composite bequest motive encompassing both financial bequests $b^i_{t+1} \geq 0$ and education expenditure $e^i_{t+1} \geq 0$ on their child. We adopt the following specification:
 
-$$U^i = \ln(c^i_t) + \beta \ln\!\left( (b^i_{t+1})^\gamma \cdot (e^i_{t+1})^{1-\gamma} \right) \tag{3}$$
+$$
+U^i = \ln(c^i_t) + \beta \ln\!\left( (b^i_{t+1})^\gamma \cdot (e^i_{t+1})^{1-\gamma} \right) \tag{3}
+$$
 
 where $\beta > 0$ is the weight on the composite bequest motive and $\gamma \in (0,1)$ is the preference share allocated to financial (taxable) bequests relative to human capital (untaxed) bequests. Equation $(3)$ is equivalent to:
 
-$$U^i = \ln(c^i_t) + \beta\gamma \ln(b^i_{t+1}) + \beta(1-\gamma)\ln(e^i_{t+1}) \tag{4}$$
+$$
+U^i = \ln(c^i_t) + \beta\gamma \ln(b^i_{t+1}) + \beta(1-\gamma)\ln(e^i_{t+1}) \tag{4}
+$$
 
 The Cobb-Douglas structure in $(3)$ is chosen for its analytical tractability: it yields closed-form solutions and generates clean substitution elasticities, while preserving the essential tension between the two bequest channels.
 
@@ -164,7 +172,9 @@ The government levies an estate tax at rate $\tau_e \in [0,1)$ on financial bequ
 
 The old agent's budget constraint is:
 
-$$c^i_t + (1 + \tau_e)\, b^i_{t+1} + p_t\, e^i_{t+1} = \mathcal{W}^i_t \tag{5}$$
+$$
+c^i_t + (1 + \tau_e)\, b^i_{t+1} + p_t\, e^i_{t+1} = \mathcal{W}^i_t \tag{5}
+$$
 
 where $p_t$ is the equilibrium price of one unit of elite education in period $t$. The term $(1+\tau_e)b^i_{t+1}$ reflects the fact that delivering one unit of financial bequest to the child costs the parent $(1+\tau_e)$ units of wealth: one unit reaches the child, and $\tau_e$ units are remitted to the government. By contrast, one unit of educational expenditure costs the parent exactly $p_t$ units, with no additional tax wedge.
 
@@ -174,7 +184,9 @@ where $p_t$ is the equilibrium price of one unit of elite education in period $t
 
 The human capital of a type-$i$ child born in period $t+1$ is determined by parental education investment and the average social human capital in the economy:
 
-$$h^i_{t+1} = A \cdot (e^i_t)^\alpha \cdot (\bar{h}_t)^{1-\alpha}, \qquad \alpha \in (0,1) \tag{6}$$
+$$
+h^i_{t+1} = A \cdot (e^i_t)^\alpha \cdot (\bar{h}_t)^{1-\alpha}, \qquad \alpha \in (0,1) \tag{6}
+$$
 
 where $A > 0$ is a productivity parameter, $e^i_t$ is the education expenditure made by the type-$i$ parent in period $t$, and $\bar{h}_t \equiv \lambda h^W_t + (1-\lambda) h^P_t$ is the population-average human capital stock, which the individual dynasty takes as given. The term $(\bar{h}_t)^{1-\alpha}$ captures peer effects at elite institutions: the quality of education received by a given child depends not only on resources spent but on the caliber of the peer group, which is a function of aggregate human capital.
 
@@ -186,65 +198,99 @@ Equation $(6)$ implies that for fixed $\bar{h}_t$, human capital is strictly con
 
 **Derivation of Optimal Bequests.** The old agent of type $i$ maximizes $(4)$ subject to $(5)$, choosing $c^i_t$, $b^i_{t+1}$, and $e^i_{t+1}$, taking $\mathcal{W}^i_t$, $\tau_e$, $p_t$, and $\bar{h}_t$ as given. The problem is:
 
-$$\max_{c^i_t,\, b^i_{t+1},\, e^i_{t+1}} \; \ln(c^i_t) + \beta\gamma \ln(b^i_{t+1}) + \beta(1-\gamma)\ln(e^i_{t+1})$$
+$$
+\max_{c^i_t,\, b^i_{t+1},\, e^i_{t+1}} \; \ln(c^i_t) + \beta\gamma \ln(b^i_{t+1}) + \beta(1-\gamma)\ln(e^i_{t+1})
+$$
 
 subject to $(5)$ and the non-negativity constraints $c^i_t, b^i_{t+1}, e^i_{t+1} \geq 0$.
 
 The objective is strictly concave and the constraint set is compact (given $\mathcal{W}^i_t > 0$), so a unique interior solution exists whenever $\beta > 0$ and $\gamma \in (0,1)$. The Lagrangian is:
 
-$$\mathcal{L} = \ln(c^i_t) + \beta\gamma \ln(b^i_{t+1}) + \beta(1-\gamma)\ln(e^i_{t+1}) + \mu\!\left[\mathcal{W}^i_t - c^i_t - (1+\tau_e)b^i_{t+1} - p_t e^i_{t+1}\right]$$
+$$
+\mathcal{L} = \ln(c^i_t) + \beta\gamma \ln(b^i_{t+1}) + \beta(1-\gamma)\ln(e^i_{t+1}) + \mu\!\left[\mathcal{W}^i_t - c^i_t - (1+\tau_e)b^i_{t+1} - p_t e^i_{t+1}\right]
+$$
 
 The first-order conditions are:
 
-$$\frac{1}{c^i_t} = \mu \tag{7}$$
+$$
+\frac{1}{c^i_t} = \mu \tag{7}
+$$
 
-$$\frac{\beta\gamma}{b^i_{t+1}} = \mu(1+\tau_e) \tag{8}$$
+$$
+\frac{\beta\gamma}{b^i_{t+1}} = \mu(1+\tau_e) \tag{8}
+$$
 
-$$\frac{\beta(1-\gamma)}{e^i_{t+1}} = \mu\, p_t \tag{9}$$
+$$
+\frac{\beta(1-\gamma)}{e^i_{t+1}} = \mu\, p_t \tag{9}
+$$
 
 Dividing $(8)$ by $(7)$ and $(9)$ by $(7)$, then substituting back into $(5)$:
 
-$$b^i_{t+1} = \frac{\beta\gamma}{1+\tau_e} \cdot c^i_t \tag{10}$$
+$$
+b^i_{t+1} = \frac{\beta\gamma}{1+\tau_e} \cdot c^i_t \tag{10}
+$$
 
-$$e^i_{t+1} = \frac{\beta(1-\gamma)}{p_t} \cdot c^i_t \tag{11}$$
+$$
+e^i_{t+1} = \frac{\beta(1-\gamma)}{p_t} \cdot c^i_t \tag{11}
+$$
 
 Substituting $(10)$ and $(11)$ into the budget constraint $(5)$ and collecting terms:
 
-$$c^i_t \left[1 + \beta\gamma + \beta(1-\gamma)\right] = \mathcal{W}^i_t$$
+$$
+c^i_t \left[1 + \beta\gamma + \beta(1-\gamma)\right] = \mathcal{W}^i_t
+$$
 
-$$c^i_t (1 + \beta) = \mathcal{W}^i_t$$
+$$
+c^i_t (1 + \beta) = \mathcal{W}^i_t
+$$
 
 which gives:
 
-$$\boxed{c^i_t = \frac{1}{1+\beta}\,\mathcal{W}^i_t} \tag{12}$$
+$$
+\boxed{c^i_t = \frac{1}{1+\beta}\,\mathcal{W}^i_t} \tag{12}
+$$
 
 Substituting $(12)$ back into $(10)$ and $(11)$:
 
-$$\boxed{b^i_{t+1} = \frac{\beta\gamma}{(1+\beta)(1+\tau_e)}\,\mathcal{W}^i_t} \tag{13}$$
+$$
+\boxed{b^i_{t+1} = \frac{\beta\gamma}{(1+\beta)(1+\tau_e)}\,\mathcal{W}^i_t} \tag{13}
+$$
 
-$$\boxed{e^i_{t+1} = \frac{\beta(1-\gamma)}{(1+\beta)\,p_t}\,\mathcal{W}^i_t} \tag{14}$$
+$$
+\boxed{e^i_{t+1} = \frac{\beta(1-\gamma)}{(1+\beta)\,p_t}\,\mathcal{W}^i_t} \tag{14}
+$$
 
 Equations $(12)$–$(14)$ constitute the closed-form solution to the household's problem. Several properties are immediate.
 
 **Comparative Statics with Respect to $\tau_e$.** From $(13)$ and $(14)$:
 
-$$\frac{\partial b^i_{t+1}}{\partial \tau_e} = -\frac{\beta\gamma}{(1+\beta)(1+\tau_e)^2}\,\mathcal{W}^i_t < 0 \tag{15}$$
+$$
+\frac{\partial b^i_{t+1}}{\partial \tau_e} = -\frac{\beta\gamma}{(1+\beta)(1+\tau_e)^2}\,\mathcal{W}^i_t < 0 \tag{15}
+$$
 
-$$\frac{\partial e^i_{t+1}}{\partial \tau_e} = -\frac{\beta(1-\gamma)}{(1+\beta)\,p_t^2}\,\mathcal{W}^i_t \cdot \frac{\partial p_t}{\partial \tau_e} + \frac{\beta(1-\gamma)}{(1+\beta)\,p_t}\,\frac{\partial \mathcal{W}^i_t}{\partial \tau_e} \tag{16}$$
+$$
+\frac{\partial e^i_{t+1}}{\partial \tau_e} = -\frac{\beta(1-\gamma)}{(1+\beta)\,p_t^2}\,\mathcal{W}^i_t \cdot \frac{\partial p_t}{\partial \tau_e} + \frac{\beta(1-\gamma)}{(1+\beta)\,p_t}\,\frac{\partial \mathcal{W}^i_t}{\partial \tau_e} \tag{16}
+$$
 
 In the partial-equilibrium sense — holding $p_t$ and $\mathcal{W}^i_t$ fixed — equation $(14)$ shows that $e^i_{t+1}$ is independent of $\tau_e$ directly. The substitution toward education arises because the *relative* cost of the two bequest channels changes: the effective price of a financial bequest rises from $1$ to $(1+\tau_e)$ per unit delivered, while the price of an educational bequest remains $p_t$. We may therefore examine the substitution more transparently through the Tax Shelter Ratio.
 
 **The Tax Shelter Ratio.** Define the Tax Shelter Ratio as:
 
-$$\Theta^i_t \equiv \frac{e^i_{t+1}}{b^i_{t+1}} \tag{17}$$
+$$
+\Theta^i_t \equiv \frac{e^i_{t+1}}{b^i_{t+1}} \tag{17}
+$$
 
 Substituting $(13)$ and $(14)$:
 
-$$\Theta^i_t = \frac{\beta(1-\gamma)}{(1+\beta)p_t} \cdot \frac{(1+\beta)(1+\tau_e)}{\beta\gamma} \cdot \frac{\mathcal{W}^i_t}{\mathcal{W}^i_t} = \frac{(1-\gamma)(1+\tau_e)}{\gamma\, p_t} \tag{18}$$
+$$
+\Theta^i_t = \frac{\beta(1-\gamma)}{(1+\beta)p_t} \cdot \frac{(1+\beta)(1+\tau_e)}{\beta\gamma} \cdot \frac{\mathcal{W}^i_t}{\mathcal{W}^i_t} = \frac{(1-\gamma)(1+\tau_e)}{\gamma\, p_t} \tag{18}
+$$
 
 Taking the partial derivative with respect to $\tau_e$, holding $p_t$ fixed:
 
-$$\frac{\partial \Theta^i_t}{\partial \tau_e}\bigg|_{p_t \,\text{fixed}} = \frac{1-\gamma}{\gamma\, p_t} > 0 \tag{19}$$
+$$
+\frac{\partial \Theta^i_t}{\partial \tau_e}\bigg|_{p_t \,\text{fixed}} = \frac{1-\gamma}{\gamma\, p_t} > 0 \tag{19}
+$$
 
 Thus, in partial equilibrium, a higher estate tax unambiguously tilts the bequest portfolio away from taxable financial transfers and toward tax-exempt educational investments. Note that $\Theta^i_t$ is independent of dynasty type (it does not depend on $\mathcal{W}^i_t$) in partial equilibrium: the substitution incentive is symmetric across wealth levels. The asymmetry between $W$ and $P$ dynasties arises in general equilibrium through the tuition price channel, to which we now turn.
 
@@ -254,11 +300,15 @@ Thus, in partial equilibrium, a higher estate tax unambiguously tilts the beques
 
 Aggregate effective demand for elite education is:
 
-$$\mathcal{E}_t = \lambda e^W_t + \mu(1-\lambda) e^P_t \tag{20}$$
+$$
+\mathcal{E}_t = \lambda e^W_t + \mu(1-\lambda) e^P_t \tag{20}
+$$
 
 The equilibrium tuition price is determined by a linear inverse supply function:
 
-$$p_t = p_0 + \phi\,\mathcal{E}_t, \qquad p_0 > 0,\; \phi > 0 \tag{21}$$
+$$
+p_t = p_0 + \phi\,\mathcal{E}_t, \qquad p_0 > 0,\; \phi > 0 \tag{21}
+$$
 
 where $p_0$ is the baseline (zero-demand) cost and $\phi$ indexes the sensitivity of tuition to aggregate demand — the degree of capacity constraint. Equation $(21)$ is a simplification of a more general increasing, convex schedule; the linear form permits a clean closed-form analysis.
 
@@ -266,19 +316,27 @@ where $p_0$ is the baseline (zero-demand) cost and $\phi$ indexes the sensitivit
 
 **Tuition Equilibrium.** Substituting the demand functions $(14)$ into $(20)$ and then into $(21)$, and using type-specific wealth levels $\mathcal{W}^W_t$ and $\mathcal{W}^P_t$:
 
-$$p_t = p_0 + \phi \left[ \lambda \cdot \frac{\beta(1-\gamma)}{(1+\beta)p_t}\,\mathcal{W}^W_t + \mu(1-\lambda) \cdot \frac{\beta(1-\gamma)}{(1+\beta)p_t}\,\mathcal{W}^P_t \right] \tag{22}$$
+$$
+p_t = p_0 + \phi \left[ \lambda \cdot \frac{\beta(1-\gamma)}{(1+\beta)p_t}\,\mathcal{W}^W_t + \mu(1-\lambda) \cdot \frac{\beta(1-\gamma)}{(1+\beta)p_t}\,\mathcal{W}^P_t \right] \tag{22}
+$$
 
 Multiplying both sides by $p_t$ and rearranging:
 
-$$p_t^2 - p_0 p_t = \phi \cdot \frac{\beta(1-\gamma)}{1+\beta}\left[\lambda\,\mathcal{W}^W_t + \mu(1-\lambda)\,\mathcal{W}^P_t\right] \tag{23}$$
+$$
+p_t^2 - p_0 p_t = \phi \cdot \frac{\beta(1-\gamma)}{1+\beta}\left[\lambda\,\mathcal{W}^W_t + \mu(1-\lambda)\,\mathcal{W}^P_t\right] \tag{23}
+$$
 
 Define the weighted aggregate wealth term $\Omega_t \equiv \lambda\,\mathcal{W}^W_t + \mu(1-\lambda)\,\mathcal{W}^P_t$. Equation $(23)$ is a quadratic in $p_t$ with the unique positive root:
 
-$$p_t^* = \frac{p_0}{2} + \sqrt{\frac{p_0^2}{4} + \frac{\phi\beta(1-\gamma)\Omega_t}{1+\beta}} \tag{24}$$
+$$
+p_t^* = \frac{p_0}{2} + \sqrt{\frac{p_0^2}{4} + \frac{\phi\beta(1-\gamma)\Omega_t}{1+\beta}} \tag{24}
+$$
 
 For the analysis of comparative statics it is more convenient to work with the implicit differentiation of $(22)$. Differentiating $(22)$ totally with respect to $\tau_e$, and using the fact that $\mathcal{W}^i_t = R_t s^i_{t-1}$ does not depend directly on $\tau_e$ in this period (the estate tax is levied on bequests *given* by the current old generation, not received by them), the direct effect runs through the behavioral response of $e^i_{t+1}$:
 
-$$\frac{\partial p_t}{\partial \tau_e} = \frac{\phi\, \frac{\partial}{\partial \tau_e}\left[\lambda e^W_t + \mu(1-\lambda)e^P_t\right]}{1 - \phi(\cdots)} \tag{25}$$
+$$
+\frac{\partial p_t}{\partial \tau_e} = \frac{\phi\, \frac{\partial}{\partial \tau_e}\left[\lambda e^W_t + \mu(1-\lambda)e^P_t\right]}{1 - \phi(\cdots)} \tag{25}
+$$
 
 We revisit the sign of $(25)$ rigorously in the propositions below. The qualitative logic is transparent: a rise in $\tau_e$ raises the Tax Shelter Ratio $\Theta^i_t$, so agents shift expenditure toward education; this shifts out aggregate demand for elite education $\mathcal{E}_t$; given the upward-sloping supply in $(21)$, the equilibrium $p_t^*$ rises. This is the **tuition externality**: the fiscal response of wealthy families imposes a price increase on all families seeking elite education, including those with no estate tax exposure.
 
@@ -286,27 +344,39 @@ We revisit the sign of $(25)$ rigorously in the propositions below. The qualitat
 
 **Aggregate Production.** Competitive firms produce output using a constant-returns technology:
 
-$$Y_t = K_t^\nu H_t^{1-\nu}, \qquad \nu \in (0,1) \tag{26}$$
+$$
+Y_t = K_t^\nu H_t^{1-\nu}, \qquad \nu \in (0,1) \tag{26}
+$$
 
 where $K_t$ is the aggregate physical capital stock and $H_t = \lambda h^W_t + (1-\lambda)h^P_t$ is aggregate efficiency-weighted labor (aggregate human capital). Competitive factor pricing yields:
 
-$$R_t = \nu \left(\frac{K_t}{H_t}\right)^{\nu-1} \tag{27}$$
+$$
+R_t = \nu \left(\frac{K_t}{H_t}\right)^{\nu-1} \tag{27}
+$$
 
-$$w_t = (1-\nu) \left(\frac{K_t}{H_t}\right)^\nu \tag{28}$$
+$$
+w_t = (1-\nu) \left(\frac{K_t}{H_t}\right)^\nu \tag{28}
+$$
 
 Capital accumulates from aggregate savings: $K_{t+1} = \lambda s^W_t + (1-\lambda) s^P_t$, where $s^i_t$ follows from $(1)$.
 
 **The Mobility Gap.** Define the intergenerational mobility gap as the ratio of wealthy to non-wealthy human capital:
 
-$$M_t \equiv \frac{h^W_t}{h^P_t} \tag{29}$$
+$$
+M_t \equiv \frac{h^W_t}{h^P_t} \tag{29}
+$$
 
 Using the human capital production function $(6)$:
 
-$$M_{t+1} = \frac{h^W_{t+1}}{h^P_{t+1}} = \frac{A(e^W_t)^\alpha (\bar{h}_t)^{1-\alpha}}{A(e^P_t)^\alpha(\bar{h}_t)^{1-\alpha}} = \left(\frac{e^W_t}{e^P_t}\right)^\alpha \tag{30}$$
+$$
+M_{t+1} = \frac{h^W_{t+1}}{h^P_{t+1}} = \frac{A(e^W_t)^\alpha (\bar{h}_t)^{1-\alpha}}{A(e^P_t)^\alpha(\bar{h}_t)^{1-\alpha}} = \left(\frac{e^W_t}{e^P_t}\right)^\alpha \tag{30}
+$$
 
 Note that the peer-effect term $(\bar{h}_t)^{1-\alpha}$ cancels in the ratio, so the dynamics of $M_t$ depend entirely on the ratio of education expenditures. Substituting from $(14)$:
 
-$$M_{t+1} = \left(\frac{\mathcal{W}^W_t}{\mathcal{W}^P_t}\right)^\alpha \tag{31}$$
+$$
+M_{t+1} = \left(\frac{\mathcal{W}^W_t}{\mathcal{W}^P_t}\right)^\alpha \tag{31}
+$$
 
 since $e^i_t = \frac{\beta(1-\gamma)}{(1+\beta)p_{t-1}}\mathcal{W}^i_{t-1}$ and $p_{t-1}$ is common across types. Thus, the mobility gap evolves as the $\alpha$-th power of the wealth ratio. Because $\mathcal{W}^W_t = R_t s^W_{t-1}$ and $\mathcal{W}^P_t = R_t s^P_{t-1}$, and savings inherit the wealth differential from the prior period, $M_t$ is persistent and self-reinforcing in the baseline model without the estate tax channel.
 
@@ -318,11 +388,15 @@ We formalize these dynamics in the propositions of Section 3.10.
 
 For completeness, we specify the government's budget. Total estate tax revenue in period $t$ is:
 
-$$T_t = \tau_e \left[\lambda\, b^W_t + (1-\lambda)\, b^P_t\right] \tag{32}$$
+$$
+T_t = \tau_e \left[\lambda\, b^W_t + (1-\lambda)\, b^P_t\right] \tag{32}
+$$
 
 Substituting $(13)$:
 
-$$T_t = \frac{\tau_e \beta\gamma}{(1+\beta)(1+\tau_e)} \left[\lambda\,\mathcal{W}^W_t + (1-\lambda)\,\mathcal{W}^P_t\right] \tag{33}$$
+$$
+T_t = \frac{\tau_e \beta\gamma}{(1+\beta)(1+\tau_e)} \left[\lambda\,\mathcal{W}^W_t + (1-\lambda)\,\mathcal{W}^P_t\right] \tag{33}
+$$
 
 In the baseline model, $T_t$ is redistributed as a lump-sum transfer $\xi_t = T_t$ to all young agents equally, augmenting $b^i_t$ in $(1)$. This specification maintains government budget balance and allows us to study the pure substitution effect of estate taxation net of redistribution. The extension to targeted transfers — for example, subsidizing public higher education — is discussed in Section 3.11 and constitutes a natural policy counterfactual. This revenue recycling assumption is the bridge between the theoretical model and the empirical mobility specification in Section 4.3, where $\text{EstateBurden}_{st}$ is measured net of lump-sum redistribution and the mobility outcome $\rho_{cs}$ is intended to capture residual effects operating through the tuition channel rather than the redistribution channel.
 
@@ -350,7 +424,9 @@ We now state the main theoretical results of the model.
 **Proposition 2** *(Tuition Externality).*
 *An increase in the estate tax rate $\tau_e$ raises the equilibrium tuition price $p_t^*$, thereby reducing the real value of education expenditure per dynasty for a given nominal outlay. Formally:*
 
-$$\frac{\partial p_t^*}{\partial \tau_e} > 0$$
+$$
+\frac{\partial p_t^*}{\partial \tau_e} > 0
+$$
 
 *The magnitude of the tuition externality is increasing in $\phi$ (the capacity constraint parameter), in $\lambda$ (the share of wealthy dynasties), and in $\mathcal{W}^W_t$ (wealthy dynasty wealth).*
 
@@ -363,13 +439,17 @@ $$\frac{\partial p_t^*}{\partial \tau_e} > 0$$
 **Proposition 3** *(Perverse Progressivity: The Mobility Trap).*
 *Suppose that $\phi > 0$ (capacity-constrained elite education supply), $\lambda > 0$, and $\mathcal{W}^W_t / \mathcal{W}^P_t > 1$. Then under sufficiently high capacity constraints (large $\phi$), an increase in the estate tax rate $\tau_e$ widens the intergenerational mobility gap $M_{t+1}$:*
 
-$$\frac{\partial M_{t+1}}{\partial \tau_e} > 0$$
+$$
+\frac{\partial M_{t+1}}{\partial \tau_e} > 0
+$$
 
 *We call this the "perverse progressivity" result: a nominally progressive fiscal instrument — the estate tax — widens human capital inequality across dynasties.*
 
 *Proof sketch.* From $(30)$–$(31)$, $M_{t+1} = (e^W_t / e^P_t)^\alpha$ in partial equilibrium, which equals $(\mathcal{W}^W_t/\mathcal{W}^P_t)^\alpha$ and is independent of $\tau_e$. The effect of $\tau_e$ on $M_{t+1}$ thus runs entirely through the general equilibrium tuition channel. From Proposition 2, $\partial p_t^* / \partial \tau_e > 0$. From $(14)$, $e^i_{t+1} = \frac{\beta(1-\gamma)}{(1+\beta)p_t}\mathcal{W}^i_t$, which is decreasing in $p_t$ symmetrically for both types, so the *ratio* $e^W / e^P = \mathcal{W}^W / \mathcal{W}^P$ is unaffected by the price level in the baseline. The mobility-trap result therefore requires a richer mechanism: either (a) wealthy dynasties have greater ability to substitute from $b^W$ to $e^W$ (i.e., $\lambda$ is large and $b^W_t$ is large, so they can absorb the price increase), or (b) access asymmetry ($\mu < 1$) means that non-wealthy families face a higher effective price per unit of quality education, so the price increase has a greater real impact on non-wealthy human capital investment. Under interpretation (b), the effective education production function for non-wealthy dynasties is $h^P_{t+1} = A(\mu e^P_t)^\alpha (\bar{h}_t)^{1-\alpha}$, which introduces an asymmetry in the human capital ratio:
 
-$$M_{t+1} = \left(\frac{e^W_t}{\mu e^P_t}\right)^\alpha = \frac{1}{\mu^\alpha}\left(\frac{e^W_t}{e^P_t}\right)^\alpha \tag{34}$$
+$$
+M_{t+1} = \left(\frac{e^W_t}{\mu e^P_t}\right)^\alpha = \frac{1}{\mu^\alpha}\left(\frac{e^W_t}{e^P_t}\right)^\alpha \tag{34}
+$$
 
 Now $M_{t+1} > (\mathcal{W}^W_t/\mathcal{W}^P_t)^\alpha$ for any $\mu < 1$, and as $p_t^*$ rises (via Proposition 2), the effective per-dollar return to education for non-wealthy families falls relative to wealthy families (since wealthy families may supplement with financial resources liberated from the estate tax channel). Formally, differentiating $(34)$ with respect to $\tau_e$ and applying Propositions 1–2 yields $\partial M_{t+1}/\partial \tau_e > 0$ under the sufficient condition $\phi\lambda\mathcal{W}^W_t > \phi\mu(1-\lambda)\mathcal{W}^P_t$, i.e., wealthy demand dominates tuition pricing. $\blacksquare$
 
@@ -397,13 +477,17 @@ The core empirical challenge is separating the causal effect of estate tax burde
 
 The key policy variable is the **marginal net-of-bequest-tax rate**: the after-tax value of transmitting one additional dollar as a financial bequest $b^i_{t+1}$, relative to the after-tax value of transmitting wealth through education expenditure $e^i_{t+1}$. Because current law treats tuition payments as outside the taxable estate when paid directly to an educational institution (IRC §2503(e)), the effective tax price on $e^i_{t+1}$ is $1.0$ regardless of the statutory estate tax rate — exactly the tax asymmetry encoded in Assumption 4 of the model. The tax price on financial bequests, by contrast, equals $(1 - \tau_e^{iw_t})$, where $\tau_e^{iw_t}$ denotes the marginal estate tax rate applicable to household $i$ given wealth $w$ in year $t$. Define the **bequest tax price** as:
 
-$$P_{it} = 1 - \tau_e^{i}(w_{it})$$
+$$
+P_{it} = 1 - \tau_e^{i}(w_{it})
+$$
 
 where $\tau_e^{i}(w_{it})$ is the marginal statutory estate tax rate evaluated at the household's gross estate. A decrease in $P_{it}$ — that is, a higher marginal estate tax rate $\tau_e$ — raises the relative cost of financial bequests and, under the substitution mechanism derived in Section 3, increases the optimal Tax Shelter Ratio $\Theta^i_t$.
 
 The baseline difference-in-differences specification is:
 
-$$y_{it} = \beta_0 + \beta_1 \ln P_{it} + \mathbf{X}_{it}'\boldsymbol{\gamma} + \alpha_i + \delta_t + \varepsilon_{it} \tag{4.1}$$
+$$
+y_{it} = \beta_0 + \beta_1 \ln P_{it} + \mathbf{X}_{it}'\boldsymbol{\gamma} + \alpha_i + \delta_t + \varepsilon_{it} \tag{4.1}
+$$
 
 where $y_{it}$ denotes the outcome of interest for household $i$ in survey year $t$; $\alpha_i$ denotes a household fixed effect absorbing time-invariant unobservables including preferences, risk tolerance, and dynastic education norms; $\delta_t$ denotes a year fixed effect absorbing common macroeconomic shocks, aggregate trends in higher education costs, and national-level changes in the returns to schooling; and $\varepsilon_{it}$ is an idiosyncratic error term. Standard errors are clustered at the wealth-percentile-by-year cell to allow for arbitrary serial correlation within wealth groups, which is the relevant level at which the policy treatment varies.
 
@@ -421,19 +505,25 @@ The second prediction of the model — Proposition 2, that increased demand for 
 
 The reduced-form tuition equation is:
 
-$$\ln(\text{Tuition}_{jt}) = \mu_0 + \mu_1 \text{WealthShare}_{jt} + \mathbf{Z}_{jt}'\boldsymbol{\lambda} + \phi_j + \psi_t + \nu_{jt} \tag{4.2}$$
+$$
+\ln(\text{Tuition}_{jt}) = \mu_0 + \mu_1 \text{WealthShare}_{jt} + \mathbf{Z}_{jt}'\boldsymbol{\lambda} + \phi_j + \psi_t + \nu_{jt} \tag{4.2}
+$$
 
 where $\text{WealthShare}_{jt}$ denotes the share of enrolled students at institution $j$ in year $t$ whose family income exceeds the 90th percentile of the national income distribution (proxied using Chetty et al. 2020 mobility report card data linked to IPEDS enrollment records); $\phi_j$ is an institution fixed effect; $\psi_t$ is a year fixed effect; $\mathbf{Z}_{jt}$ is a vector of institution-level time-varying controls including log endowment per student, log research expenditure per student, the faculty-to-student ratio, and an indicator for whether the institution received a federal land-grant appropriation change; and $\nu_{jt}$ is the idiosyncratic error clustered at the institution level.
 
 The 2SLS design constructs the instrument for $\text{WealthShare}_{jt}$ from the geographic distribution of an institution's enrolled students interacted with the federal and state estate tax policy applicable to each origin state in year $t$. Specifically, for each institution $j$, let $\omega_{js}$ denote the pre-reform (pre-2001) share of enrolled students drawn from state $s$, constructed from IPEDS enrollment by state-of-residence data. The instrument is:
 
-$$Z_{jt}^{\text{estate}} = \sum_{s} \omega_{js} \cdot \ln P_{st} \tag{4.3}$$
+$$
+Z_{jt}^{\text{estate}} = \sum_{s} \omega_{js} \cdot \ln P_{st} \tag{4.3}
+$$
 
 where $P_{st} = 1 - \tau_e^{s}(w_{st}^*)$ is the net-of-tax rate applicable to a representative wealthy household in state $s$ in year $t$, evaluated at the 95th percentile of the state wealth distribution using SCF wealth imputations. This Bartik-style instrument shifts the bequest tax price facing the pool of prospective wealthy applicants to institution $j$ based on the institution's pre-reform geographic enrollment distribution, which is plausibly exogenous to subsequent tuition-setting decisions conditional on institution fixed effects. The exclusion restriction requires that the pre-reform geographic distribution of an institution's wealthy applicant pool affects tuition only through its effect on the composition of enrollment demand, not through direct political economy channels affecting institutional behavior.
 
 The first-stage equation is:
 
-$$\text{WealthShare}_{jt} = \pi_0 + \pi_1 Z_{jt}^{\text{estate}} + \mathbf{Z}_{jt}'\boldsymbol{\rho} + \phi_j + \psi_t + \eta_{jt} \tag{4.4}$$
+$$
+\text{WealthShare}_{jt} = \pi_0 + \pi_1 Z_{jt}^{\text{estate}} + \mathbf{Z}_{jt}'\boldsymbol{\rho} + \phi_j + \psi_t + \eta_{jt} \tag{4.4}
+$$
 
 The predicted values $\widehat{\text{WealthShare}}_{jt}$ from (4.4) are substituted for $\text{WealthShare}_{jt}$ in the structural equation (4.2). The coefficient $\mu_1$ in the second stage estimates the causal effect of a one-percentage-point increase in the wealthy-family enrollment share on log tuition. The model predicts $\mu_1 > 0$: institutions with higher wealthy-family enrollment, induced by estate tax-driven substitution toward education expenditure $e^i_{t+1}$, charge higher tuition $p_t$, consistent with a price-discriminating equilibrium in which selective institutions capture rent from high-willingness-to-pay households. Standard errors in the 2SLS specification are clustered at the institution level, and the Montiel Olea-Pflueger (2013) effective F-statistic is reported to assess instrument relevance.
 
@@ -447,7 +537,9 @@ The specification exploits cross-state variation in effective estate tax burdens
 
 The estimating equation is:
 
-$$\rho_{cs} = \kappa_0 + \kappa_1 \text{EstateBurden}_{st} + \kappa_2 \text{SelTuition}_{st} + \mathbf{W}_{st}'\boldsymbol{\zeta} + \alpha_c + \delta_t + u_{cst} \tag{4.5}$$
+$$
+\rho_{cs} = \kappa_0 + \kappa_1 \text{EstateBurden}_{st} + \kappa_2 \text{SelTuition}_{st} + \mathbf{W}_{st}'\boldsymbol{\zeta} + \alpha_c + \delta_t + u_{cst} \tag{4.5}
+$$
 
 where $\rho_{cs}$ is the rank-rank mobility coefficient for commuting zone $c$ located in state $s$ for children in cohort $t$; $\text{EstateBurden}_{st}$ is a continuous measure of the effective estate tax burden in state $s$ in year $t$, defined as the average effective estate tax rate facing estates between the 90th and 99th percentiles of the state wealth distribution, calculated by applying both federal and state estate tax schedules to the SCF wealth distribution; $\text{SelTuition}_{st}$ is the enrollment-weighted average log tuition at selective institutions primarily serving students from state $s$; $\alpha_c$ is a commuting-zone fixed effect; $\delta_t$ is a cohort-year fixed effect; and $\mathbf{W}_{st}$ includes state-level time-varying controls for the Gini coefficient of household income, the unemployment rate, per-pupil K-12 public education expenditure, and the share of the state workforce in college-intensive occupations. Standard errors are clustered at the state level.
 
