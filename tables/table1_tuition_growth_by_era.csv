@@ -1,0 +1,19 @@
+era,tier,year_start,year_end,n_years,tuition_start,tuition_end,cagr_pct
+Pre-EGTRRA (1995–2001),All Private 4-Year (avg.),1995,2001,6,12216.0,16233.0,4.85
+Pre-EGTRRA (1995–2001),Public 4-Year OOS (avg.),1995,2001,6,8435.0,11039.0,4.59
+EGTRRA phase-down (2001–2009),Highly Selective (Barron's Most Comp.),2001,2009,8,26100.0,37400.0,4.6
+EGTRRA phase-down (2001–2009),Less Selective (Barron's Competitive),2001,2009,8,14500.0,21100.0,4.8
+EGTRRA phase-down (2001–2009),All Private 4-Year (avg.),2001,2009,8,16233.0,23712.0,4.85
+EGTRRA phase-down (2001–2009),Public 4-Year OOS (avg.),2001,2009,8,11039.0,18548.0,6.7
+Repeal + TRA (2010–2012),Highly Selective (Barron's Most Comp.),2010,2012,2,38200.0,40900.0,3.47
+Repeal + TRA (2010–2012),Less Selective (Barron's Competitive),2010,2012,2,21900.0,23600.0,3.81
+Repeal + TRA (2010–2012),All Private 4-Year (avg.),2010,2012,2,24580.0,26066.0,2.98
+Repeal + TRA (2010–2012),Public 4-Year OOS (avg.),2010,2012,2,20093.0,22958.0,6.89
+ATRA (2013–2017),Highly Selective (Barron's Most Comp.),2013,2017,4,42500.0,48500.0,3.36
+ATRA (2013–2017),Less Selective (Barron's Competitive),2013,2017,4,24500.0,27900.0,3.3
+ATRA (2013–2017),All Private 4-Year (avg.),2013,2017,4,27253.0,31231.0,3.46
+ATRA (2013–2017),Public 4-Year OOS (avg.),2013,2017,4,23066.0,26290.0,3.32
+TCJA (2018–2022),Highly Selective (Barron's Most Comp.),2018,2022,4,50000.0,55500.0,2.64
+TCJA (2018–2022),Less Selective (Barron's Competitive),2018,2022,4,28700.0,31000.0,1.95
+TCJA (2018–2022),All Private 4-Year (avg.),2018,2022,4,32410.0,35551.0,2.34
+TCJA (2018–2022),Public 4-Year OOS (avg.),2018,2022,4,27357.0,29150.0,1.6

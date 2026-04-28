@@ -1,0 +1,29 @@
+year,top_rate_pct,exemption_M,effective_burden_5M,effective_burden_10M,high_estate_tax,era
+1995,55,0.6,0.484,0.517,True,Pre-EGTRRA (55%)
+1996,55,0.6,0.484,0.517,True,Pre-EGTRRA (55%)
+1997,55,0.6,0.484,0.517,True,Pre-EGTRRA (55%)
+1998,55,0.625,0.4813,0.5156,True,Pre-EGTRRA (55%)
+1999,55,0.65,0.4785,0.5142,True,Pre-EGTRRA (55%)
+2000,55,0.675,0.4758,0.5129,True,Pre-EGTRRA (55%)
+2001,55,0.675,0.4758,0.5129,True,Pre-EGTRRA (55%)
+2002,50,1.0,0.4,0.45,True,EGTRRA phase-down
+2003,49,1.0,0.392,0.441,True,EGTRRA phase-down
+2004,48,1.5,0.336,0.408,True,EGTRRA phase-down
+2005,47,1.5,0.329,0.3995,True,EGTRRA phase-down
+2006,46,2.0,0.276,0.368,True,EGTRRA phase-down
+2007,45,2.0,0.27,0.36,True,EGTRRA phase-down
+2008,45,2.0,0.27,0.36,True,EGTRRA phase-down
+2009,45,3.5,0.135,0.2925,False,EGTRRA phase-down
+2010,0,999.0,0.0,0.0,False,Repeal (2010)
+2011,35,5.0,0.0,0.175,False,TRA 2010 transition
+2012,35,5.12,0.0,0.1708,False,TRA 2010 transition
+2013,40,5.25,0.0,0.19,False,ATRA (40%)
+2014,40,5.34,0.0,0.1864,False,ATRA (40%)
+2015,40,5.43,0.0,0.1828,False,ATRA (40%)
+2016,40,5.45,0.0,0.182,False,ATRA (40%)
+2017,40,5.49,0.0,0.1804,False,ATRA (40%)
+2018,40,11.18,0.0,0.0,False,TCJA (doubled exempt.)
+2019,40,11.4,0.0,0.0,False,TCJA (doubled exempt.)
+2020,40,11.58,0.0,0.0,False,TCJA (doubled exempt.)
+2021,40,11.7,0.0,0.0,False,TCJA (doubled exempt.)
+2022,40,12.06,0.0,0.0,False,TCJA (doubled exempt.)

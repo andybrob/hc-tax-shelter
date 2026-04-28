@@ -1,0 +1,5 @@
+tier,mean_growth_high_ET,mean_growth_low_ET,difference,n_high_ET,n_low_ET,t_stat,p_value,significant_5pct
+Highly Selective (Barron's Most Comp.),4.83,3.08,1.75,7,14,4.33,0.0026,True
+Less Selective (Barron's Competitive),4.78,3.15,1.63,7,14,5.998,0.0,True
+All Private 4-Year (avg.),4.8,3.35,1.45,13,14,3.566,0.0017,True
+Public 4-Year OOS (avg.),5.77,3.77,2.0,13,14,2.077,0.0491,True
