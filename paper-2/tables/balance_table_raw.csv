@@ -1,0 +1,11 @@
+group,variable,mean,sd,n_obs
+Treated (ever_treated=1),tuition_oos,16607.2496,7210.9924,4054
+Treated (ever_treated=1),tuition_instate,14500.9262,8395.2848,4054
+Treated (ever_treated=1),log_tuition_oos,9.6187,0.467,4054
+Treated (ever_treated=1),income_rel_natl,0.9803,0.1091,4054
+Treated (ever_treated=1),par_top1pc,0.0244,0.0402,1743
+Control (ever_treated=0),tuition_oos,16088.1982,8043.0138,21586
+Control (ever_treated=0),tuition_instate,13991.0117,9096.0771,21586
+Control (ever_treated=0),log_tuition_oos,9.5543,0.5452,21586
+Control (ever_treated=0),income_rel_natl,1.0634,0.1426,21586
+Control (ever_treated=0),par_top1pc,0.0255,0.0363,8664

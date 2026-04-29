@@ -1,0 +1,2 @@
+beta_hat,wild_se,wild_pval,ci_lower,ci_upper,n_boot,crv1_se,crv1_pval,method
+-0.02412697863591693,0.02118884673072008,0.5075075075075075,-0.06343532893415464,0.016346118931484042,999,0.021667,0.271,"Rademacher WCB, impose-null, B=999, CGM 2008"

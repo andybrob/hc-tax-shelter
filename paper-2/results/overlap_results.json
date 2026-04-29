@@ -1,0 +1,10 @@
+{
+  "max_smd": 0.5830760510780519,
+  "balance_assessment": "CONCERN",
+  "n_treated_states": 6,
+  "n_control_states": 41,
+  "treated_ps_mean": 0.16000167866053785,
+  "control_ps_mean": 0.12299611167735229,
+  "ipw_coef": -0.020200556766371187,
+  "ipw_se": 0.02068549063528991
+}
